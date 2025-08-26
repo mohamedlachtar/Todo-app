@@ -1,0 +1,9 @@
+{
+  "i18n-ally.localesPaths": ["src/constants/languages"],
+  "i18n-ally.sourceLanguage": "en",
+  "i18n-ally.keystyle": "nested",
+  "sonarlint.connectedMode.project": {
+    "connectionId": "https-sonarqube-Todo-App-com",
+    "projectKey": "walloud24_Todo-App_34a8c218-5b3e-459d-926b-e46ee0253553"
+  }
+}
